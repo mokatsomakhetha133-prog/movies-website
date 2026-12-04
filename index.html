@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>STREAMING WEBSITE</title>
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" >
+	<style type="text/css">
+		section{
+			display: flex;
+			margin: 5%;
+
+			
+		}
+
+		
+
+		}
+		img{
+			margin: 5%;
+		}
+		header{
+			display: flex;
+
+
+		}
+		img:hover{
+			background-color: red;
+			   transform: scale(1.05);
+			   object-fit: cover;
+			   border-radius: 8px;
+			   box-shadow: 0 20px 40px rgba(0, 0, 0, 1.15);
+			opacity: 2;
+			filter: brightness(1.3);
+			margin: 5%;
+			border-style: solid;
+		}
+		h4{
+			text-align: center;
+			color: red;
+			font-weight: bolder;
+		}
+		a:hover{
+			background-color: red;
+			color: green;
+		}
+		h1{
+			text-align: center;
+			margin: 3%;
+		}
+		h3{
+			text-align: center;
+		}
+
+		
+		
+	</style>
+</head>
+<body>
+
+	 <div class="container">
+
+    
+  <div id="one">
+	<header class="card-header bg-primary p-3">
+		 
+		<h1 id="me">LETS ENJOY STREAMING TOGETHER</h1>
+		<nav class="card-link">
+			<a class="btn btn-success" href="index.html">home</a>
+			<a class="btn btn-success" href="page1.html">Watch Now</a>
+			 
+
+		</nav>
+	</header><br><br>
+	<a class="btn btn-success" href="#info">Info</a>
+    <h3>LET US KNOW YOU</h3>
+	<form action="/action_page.php">
+  <div class="mb-3 mt-3">
+    <label for="email" class="form-label">Email:</label>
+    <input type="email" class="form-control" id="email" placeholder="Enter email" name="email" required>
+  </div>
+  <div class="mb-3">
+    <label for="pwd" class="form-label">Password:</label>
+    <input type="password" class="form-control" id="pwd" placeholder="Enter password" name="pswd" required>
+  </div>
+  <div class="form-check mb-3">
+    <label class="form-check-label">
+      <input  class="form-check-input" type="checkbox" name="remember"> Remember me
+    </label>
+  </div>
+  <button id="btn" type="reset" onclick="submition()" class="btn btn-primary">Submit</button>
+  <button id="btnn" type="button" onclick="Messages()" class="btn btn-primary">verify</button>
+</form>
+
+	<h1 id="info">SHORT INFO...</h1>
+
+	<h4>TRENDING:</h4>
+ <section>
+
+	<img  src="him.jpg" width="30%" height="30%" class="image-fluid" onclick="previewImage(this)">
+	<img src="killbill.jpg" width="30%" height="30%" class="image-fluid" onclick="previewImage(this)">
+	<img src="advendures.jpg" width="30%" height="30%" class="image-fluid" onclick="previewImage(this)">
+ </section>
+
+<h4>POPULAR:</h4>
+  <section>
+
+	<img src="fast.jpg" width="30%" height="30%" class="image-fluid" onclick="previewImage(this)">
+	<img src="kunfu.jpg" width="30%" height="30%"class="image-fluid" onclick="previewImage(this)">
+	<img src="him2.jpg" width="30%" height="30%"class="image-fluid" onclick="previewImage(this)">
+ </section>
+   <a class="btn btn-success" href="#me">Top</a>
+ <h4>NEW RELEASED:</h4>
+  <section>
+
+	<img src="ipman.jpg" width="30%" height="30%"class="image-fluid" onclick="previewImage(this)">
+	<img src="nose.jpg" width="30%" height="30%" class="image-fluid" onclick="previewImage(this)">
+	<img src="rambo.jpg" width="30%" height="30%" class="image-fluid" onclick="previewImage(this)">
+ </section>
+</div>
+
+
+
+</div>
+<script>
+	
+	 	function previewImage(img){
+ 		window.open(img.src, "blank");
+ 	}
+
+ 	function Messages(){
+ 			let a=document.getElementById("email").value;
+ 			let b=document.getElementById("pwd").value;
+ 			let c=document.getElementById("btn").value;
+
+ 			if(a=="" && a!="@"){
+ 				alert("enter your email pls!!");
+
+ 			}
+ 					else if(!a.includes("@")){
+ 						alert("invalid email");
+ 					}
+ 			else{
+ 				alert(a + " You are welcome ");
+ 			}
+
+ 			if(b==""){
+ 				alert("Enter your password!!");
+
+ 			}
+ 		}
+
+ 		function submition(){
+ 			let a=document.getElementById("email").value;
+ 			let b=document.getElementById("pwd").value;
+ 			let c=document.getElementById("btn").value;
+
+ 			if(a=="" && b==""){
+ 				alert("enter information first");
+ 			}else{
+ 				alert("Information submitted sccessfully");
+ 			}
+ 		}
+
+ 			
+ 	
+</script>
+</body>
+</html>
