@@ -1,0 +1,871 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>STREAM TOGETHER</title>
+	<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+
+	<style type="text/css">
+		
+
+		.logo{ background:brown;
+			border: solid;
+			width: 180px;
+			height: 180px;
+		   content-visibility: center;
+			border-radius:50px;
+		}
+		section{
+			display: flex;
+			
+		}
+		h1{
+			margin: 4%;
+			margin-left: 7%;
+			color: white;
+			text-align: center;
+		}
+		body{
+			background-image: url("background.jpg");
+			background-size: cover;
+			background-repeat: no-repeat;
+
+		}
+		h2{
+			color: white;
+			text-align: center;
+			margin-left: 35%;
+			margin-top: 5%;
+		}
+		#mp{
+			color: white;
+			text-align: center;
+			background-color: lightcoral;
+			display: flow;
+
+
+		}
+		
+		.mppp{
+			
+		}
+		nav{
+			margin-top: 2%;
+			margin-left: 37%;
+			display: flex;
+		}
+		main{
+			display: flow;
+		}
+
+		video:hover{
+			background-color: red;
+			   transform: scale(1.05);
+			   object-fit: cover;
+			   border-radius: 8px;
+			   box-shadow: 0 20px 40px rgba(0, 0, 0, 1.15);
+			opacity: 2;
+			filter: brightness(1.3);
+			margin: 5%;
+			border: solid white;
+		}
+
+		a{
+			border:green solid;
+			color: blue;
+			background: white;
+			margin: 4%;
+			width: 55%;
+			
+			
+		}
+		video{
+			margin: 2%;
+
+		}
+		
+		
+		
+
+		
+		button{
+			margin: 2%;
+			width: 40%;
+		}
+
+		button:hover{
+			background-color: black;
+			color: white;
+		}
+
+		.info{
+			text-align: center;
+			color: white;
+			font-weight: bolder ;
+			
+			display: flow;
+		}
+		.movie-card{display: ; width: 150px; background: black; color: white; padding: 10px; margin: 10px; float: left}
+		.movie-card.show{display: block;}
+		.movie-card img{width: 100%;}
+
+		@media(max-width: 320px){
+			nav{
+				display: flow;
+			}
+		}
+
+		@media (max-width: 768px){
+		  #max{
+				display: grid;
+				grid-column-template: repeat(1,1fr);
+			}
+			div{
+				margin: 5%;
+
+			}
+		}
+
+		
+	</style>
+</head>
+<body>
+   
+	<section class="h1">
+		<img src="logo.jpg" height="700px" width="700px" class="logo">
+	</section>
+	<nav class="card-link">
+			<a class="btn btn-success" href="index.html">home</a>
+			<a class="btn btn-success" href="page1.html">browse</a><br><br>
+			 
+	</nav>
+			
+	
+		
+
+		<h1 id="yoh">LETS ENJOY STREAMING TOGETHER</h1>
+
+		<div class="container" style="background: lightyellow; padding: 10px;">
+			<h4><strong>Saved Movies List:</strong></h4>
+			<div id="savedList">No movies saved yet</div>
+		</div>
+	
+		
+
+	</section>
+
+	<div class="container my-3">
+		<input type="text" id="searchtab" onkeyup="searchMovies()" class="form-control" placeholder="search movi name,actor,year">
+		<div class="mt-2">
+			
+		</div>
+	</div>
+	<a class="btn btn-success " href="#mp">Help Info</a>
+
+<main>
+
+	<section>
+		
+		<h2>WHAT DO YOU WANT TO ENJOY?</h2>
+	</section>
+		
+
+		
+	
+
+		
+
+
+
+<div class="container ">
+	<section id="max">
+	<div class="row">
+	<div class="col-md-3 col-sm-6 movie-box moviecard" >
+		<div clas="card card-body">
+			
+		<video class="movie two" width="250" controls preload="metadata" poster="picture4.jpg" >
+		
+			<source src="movie1.mp4" type="video/mp4" ><br>
+	    </video><br>
+	    <button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie1Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie1Info ">
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Badlands</p>
+	    		<p><strong>ACTORS:</strong>Sunny,Budgy</p>
+	    		<p>No guns, just blades to<br> fight different foces </p>
+	    		<p><strong>RELEASED:</strong> 2015</p>
+
+	    		<button class="btn btn-success" onclick="saveMovie('Badlands 2015','movie1.mp4','Sunny,Budgy')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Badlands 2015')">remove</button>
+	    	</div>
+	    	
+	    </div>
+	   </div>
+	</div>
+
+	
+	   
+
+	  <div class="col-md-3 col-sm-6 movie-box moviecard">
+	  	<div clas="card card-body">
+		<video class="movie two" width="250" controls preload="metadata" poster="sunny.jpg" >
+			
+			<source src="movie2.mp4" type="video/mp4" >
+
+		</video><br>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie2Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie2Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Badlands</p>
+	    		<p><strong>ACTORS:</strong>Sunny,Budgy</p>
+	    		<p>No guns, just blades to<br> fight different foces </p>
+	    		<p><strong>RELEASED:</strong> 2024</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Badlandss 2015','movie1.mp4','Sunny,Budgy')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Badlands 2015')">remove</button>
+	    	</div>
+	    	
+	    </div>
+	  </div>
+	</div>
+
+	  
+
+	  <div class="col-md-3 col-sm-6 moviecard">
+	  	<div clas="card card-body">
+		<video class="movie two" width="250" controls preload="metadata" poster="mk2.jpg">
+			
+			<source  src="movie3.mp4" type="video/mp4">
+
+		</video><br>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie3Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie3Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Badlands</p>
+	    		<p><strong>ACTORS:</strong>Sunny,Budgy</p>
+	    		<p>No guns, just blades to<br> fight different foces </p>
+	    		<p><strong>RELEASED:</strong> 1999</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Badlandsss 2015','movie1.mp4','Sunny,Budgy')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Badlands 2015')">remove</button>
+	    	</div>
+	    	
+	    </div>
+	 </div>
+	</div>
+	  
+
+	  <div class="col-md-3 col-sm-6 moviecard">
+	  	<div clas="card card-body">
+		<video class="movie two" width="250" controls preload="metadata" poster="badlands.jpg" >
+			
+			<source src="movie4.mp4" type="video/mp4">
+
+		</video><br>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie4Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie4Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Badlands</p>
+	    		<p><strong>ACTORS:</strong>Sunny,Budgy</p>
+	    		<p>No guns, just blades to<br> fight different foces </p>
+	    		<p><strong>RELEASED:</strong> 2020</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Badlandssss 2015','movie1.mp4','Sunny,Budgy')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Badlands 2015')">remove</button>
+	    	</div>
+	    	
+	    </div>
+	  </div>
+	</div>
+
+
+	 <div class="col-md-3 col-sm-6 moviecard">
+	 	<div clas="card card-body">
+		<video class="movie two" width="250" controls preload="metadata" poster="savor.jpg" >
+			
+			<source src="movie5.mp4" type="video/mp4">
+
+		</video>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie5Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie5Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Savor</p>
+	    		<p><strong>ACTORS:</strong>Frank,David</p>
+	    		<p>A gentlemen who saves<br> a kidnapped lady<br></p>
+	    		<p><strong>RELEASED:</strong> 2021</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Savor 2015','movie5.mp4','Frank,David')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Savor 2021')">remove</button>
+	    	</div>
+	    	
+	    </div>
+	</div>
+	</div>
+	 
+
+	 <div class="col-md-3 col-sm-6 moviecard">
+	 	<div clas="card card-body">
+		<video class="movie two" width="250" controls preload="metadata" poster="fast.jpg">
+			
+			<source  src="movie6.mp4" type="video/mp4">
+
+		</video>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie6Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie6Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Fast & Furious</p>
+	    		<p><strong>ACTORS:</strong>Frank,Dwayne</p>
+	    		<p>Dwyane returns home<br> for help from family </p>
+	    		<p><strong>RELEASED:</strong> Not yet</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Fast & Furious','movie6.mp4','Frank,Dwayne')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Fast & Furious')">remove</button>
+	    	</div>
+	    	
+	    </div>
+	</div>
+	</div>
+
+<div class="col-md-3 col-sm-6 moviecard">
+	<div clas="card card-body">
+		<video class="movie four" width="250" controls preload="metadata" poster="paw.jpg">
+			
+			<source  src="movie7.mp4" type="video/mp4">
+
+		</video>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie7Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie7Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>PAW</p>
+	    		<p><strong>ACTORS:</strong>Yara Shahidi,Kim</p>
+	    		<p>A movie for<br> kids happiness </p>
+	    		<p><strong>RELEASED:</strong> 2020</p>
+	    		<button class="btn btn-success" onclick="saveMovie('PAW','movie7.mp4','Yara Shahidi,Kim')">save</button>
+	    		<button class="btn btn-success" onclick="remove('PAW')">remove</button>
+	    	</div>
+	    	
+	    </div>
+	</div>
+	</div>
+
+<div class="col-md-3 col-sm-6 moviecard">
+	<div clas="card card-body">
+		<video class="movie four" width="250" controls preload="metadata" poster="paw2.jpg">
+			
+			<source  src="movie8.mp4" type="video/mp4">
+
+		</video>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie8Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie8Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Paw</p>
+	    		<p><strong>ACTORS:</strong>Yara Shahidi,Kim</p>
+	    		<p>Movie for kids<br> happiness </p>
+	    		<p><strong>RELEASED:</strong> 2011</p>
+	    		<button class="btn btn-success" onclick="saveMovie('PAWw','movie8.mp4','Yara Shahidi,Kim')">save</button>
+	    		<button class="btn btn-success" onclick="remove('PAw 2011')">remove</button>
+	    	</div>
+	    	
+	    </div>
+	</div>
+	</div>
+
+<div class="col-md-3 col-sm-6 moviecard">
+	<div clas="card card-body">
+		<video class="movie three" width="250" controls preload="metadata" poster="killbill.jpg">
+			
+			<source  src="movie9.mp4" type="video/mp4">
+
+		</video>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie9Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie9Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Kill Bill</p>
+	    		<p><strong>ACTORS:</strong>Bill,Mary</p>
+	    		<p>A woman returns for revenge to husband</p>
+	    		<p><strong>RELEASED:</strong> 2021</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Kill Bill','movie9.mp4','Bill,Mary')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Kill Bill 2015')">remove</button>
+	    	</div>
+	    	
+	    </div>
+	</div>
+	</div>
+
+<div class="col-md-3 col-sm-6 moviecard">
+	<div clas="card card-body">
+		<video class="movie three"  width="250" controls preload="metadata" poster="equaliser.jpg">
+			
+			<source  src="movie10.mp4" type="video/mp4">
+
+		</video><br>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie12Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie12Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Equaliser</p>
+	    		<p><strong>ACTORS:</strong>Bill Pullman,David</p>
+	    		<p>A very scary movie and <strong>FOR ADULTS ONLY</strong></p>
+	    		<p><strong>RELEASED:</strong> 2010</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Equaliser','movie10.mp4','David,Pulham')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Equaliser')">remove</button>
+	    	</div>
+	    	
+	    </div>
+	</div>
+	</div>
+
+		<div class="col-md-3 col-sm-6 moviecard">
+			<div clas="card card-body">
+		<video class="movie one"  width="250" controls preload="metadata" poster="vertical.jpg">
+			
+			<source  src="movie11.mp4" type="video/mp4">
+
+		</video>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie10Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie10Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Vertical</p>
+	    		<p><strong>ACTORS:</strong>Nicholas,Eric</p>
+	    		<p>People figting<br> for survival </p>
+		    	<p><strong>RELEASED:</strong> 2020</p>
+		    	<button class="btn btn-success" onclick="saveMovie('Vertical','movie11.mp4','Eric,Nicholas')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Vertical')">remove</button>
+	    	</div>
+	    	
+	    </div>
+	</div>
+	</div>
+
+		<div class="col-md-3 col-sm-6 moviecard">
+			<div clas="card card-body">
+		<video class="movie three"  width="250" controls preload="metadata" poster="alpha.jpg">
+			
+			<source  src="movie12.mkv" type="video/mp4">
+
+		</video>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie11Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie11Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Alpha</p>
+	    		<p><strong>ACTORS:</strong>Becky,Laura</p>
+	    		<p>Son of king gets lost <br>during the hunt </p>
+	    	    <p><strong>RELEASED:</strong> 2022</p>
+	    	    <button class="btn btn-success" onclick="saveMovie('Alpha','movie12.mp4','Becky','Laura')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Alpha')">remove</button>
+	    	</div>
+	    	
+	    </div>
+	</div>
+	</div>
+
+		<div class="col-md-3 col-sm-6 moviecard">
+			<div clas="card card-body">
+		<video class="movie four"  width="250" controls preload="metadata" poster="avata.jpg">
+			
+			<source  src="movie13.mp4" type="video/mp4">
+
+		</video><br>
+			<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie13Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie13Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Avatar</p>
+	    		<p><strong>ACTORS:</strong>Sam,Stephen</p>
+	    		<p>A man saves the<br> world from the army</p>
+	    		<p><strong>RELEASED:</strong> 2021</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Avatar','movie13.mp4','Sam,Stephen')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Avatar')">remove</button>
+	    	</div>
+	    </div>
+	    	
+	    </div>
+		</div>
+
+		<div class="col-md-3 col-sm-6 moviecard">
+			<div clas="card card-body">
+		<video class="movie one"  width="250" controls preload="metadata" poster="man.jpg">
+			
+			<source  src="movie14.mp4" type="video/mp4">
+
+		</video><br>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie14Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie14Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Hell</p>
+	    		<p><strong>ACTORS:</strong>Mary,Nash</p>
+	    		<p>Lost Girls</p>
+	    		<p><strong>RELEASED:</strong> 2023</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Hell','movie14.mp4','Mary,Nash')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Hell')">remove</button>
+	    	</div>
+	    </div>
+	   </div>
+		</div>
+
+		<div class="col-md-3 col-sm-6 moviecard">
+			<div clas="card card-body">
+		<video class="movie one"  width="250" controls preload="metadata" poster="thuto.jpg">
+			
+			<source  src="movie15.mp4" type="video/mp4">
+
+		</video><br>
+			<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie15Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie15Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Rushing</p>
+	    		<p><strong>ACTORS:</strong>Max,Stephen</p>
+	    		<p>A commedian</p>
+	    		<p><strong>RELEASED:</strong> 2020</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Rushing','movie15.mp4','Stephen,Max')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Rushing')">remove</button>
+	    	</div>
+	    </div>
+	    </div>
+	</div>
+		
+	    
+		<div class="col-md-3 col-sm-6 moviecard" >
+			<div clas="card card-body">
+		<video class="movie four"  width="250" controls preload="metadata" poster="thor.jpg">
+			
+			<source  src="movie16.mp4" type="video/mp4">
+
+		</video><br>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie16Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie16Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Advendures</p>
+	    		<p><strong>ACTORS:</strong>Thor,Statham</p>
+	    		<p>A group of man and woman<br> fighting for the world</p>
+	    		<p><strong>RELEASED:</strong> 2023</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Advendures','movie16.mp4','Thor,Statham')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Advendures')">remove</button>
+	    	</div>
+	    </div>
+	      </div>
+		</div>
+
+		
+
+		<div class="col-md-3 col-sm-6 moviecard">
+			<div clas="card card-body">
+		<video class="movie two"  width="250" controls preload="metadata" poster="beast.jpg">
+			
+			<source  src="movie20.mp4" type="video/mp4">
+
+		</video><br>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie17Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie17Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Beast</p>
+	    		<p><strong>ACTORS:</strong>Gongo,Daniel</p>
+	    		<p>Kids turned into monsters<br> , killing people</p>
+	    		<p><strong>RELEASED:</strong> 2017</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Beast','movie20.mp4','Gongo,Daniel')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Beast')">remove</button>
+	    	</div>
+	    </div>
+	      </div>
+		</div>
+
+		<div class="col-md-3 col-sm-6 moviecard">
+			<div class="card card-body">
+		<video class="movie one"  width="250" controls preload="metadata" poster="lone.jpg">
+			
+			<source  src="movie21.mp4" type="video/mp4">
+
+		</video><br>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie18Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie18Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Lone Survivor</p>
+	    		<p><strong>ACTORS:</strong>Mark,Taylor</p>
+	    		<p>A group of soldiers<br> in a battle</p>
+	    		<p><strong>RELEASED:</strong> 1983</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Lone Survivor','movie21.mp4','Mark,Taylor')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Lone Survivor')">remove</button>
+	    	</div>
+	    </div>
+	      </div>
+		</div>
+
+		<div class="col-md-3 col-sm-6 moviecard">
+			<div class="card card-body">
+		<video class="movie four"  width="250" controls preload="metadata" poster="lone.jpg">
+			
+			<source  src="movie21.mp4" type="video/mp4">
+
+		</video><br>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie19Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie19Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Lone Survivor</p>
+	    		<p><strong>ACTORS:</strong>Mark,Taylor</p>
+	    		<p>A group of soldiers<br> in a battle</p>
+	    		<p><strong>RELEASED:</strong> 2023</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Lone Survivor','movie1.mp4','Mark,Taylor')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Lone Survivor')">remove</button>
+	    	</div>
+	    </div>
+	      </div>
+		</div>
+
+		<div class="col-md-3 col-sm-6 moviecard">
+			<div class="card card-body">
+		<video class="movie three"  width="250" controls preload="metadata" poster="final.jpg">
+			
+			<source  src="movie22.mp4" type="video/mp4">
+
+		</video><br>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie20Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie20Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Final Destination</p>
+	    		<p><strong>ACTORS:</strong>Devon,Ali</p>
+	    		<p>A very scary movie &<br> <strong>NOT FOR KIDS</strong></p>
+	    		<p><strong>RELEASED:</strong> 2020</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Final Destination','movie22.mp4','Devon,Ali')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Final Destination')">remove</button>
+	    	</div>
+	    </div>
+		  </div>
+		</div>
+
+		<div  class="col-md-3 col-sm-6 moviecard">
+			<div class="card card-body">
+		<video class="movie one"  width="250" controls preload="metadata" poster="extraction.jpg">
+			
+			<source  src="movie23.mp4" type="video/mp4">
+
+		</video><br>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie21Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie21Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Extraction</p>
+	    		<p><strong>ACTORS:</strong>Thor,Max</p>
+	    		<p>A man who saves<br> a kidnapped kid</p>
+	    		<p><strong>RELEASED:</strong> 2014</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Extraction','movie23.mp4','Thor,Max')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Extraction')">remove</button>
+	    	</div>
+	    </div>
+		</div>
+	  </div>
+
+		
+	<div class="col-md-3 col-sm-6 moviecard">
+		<div class="card card-body">
+		<video class="movie one"  width="250" controls preload="metadata" poster="hide.jpg">
+			
+			<source  src="movie25.jpg" type="video/mp4">
+
+		</video><br>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie22Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie22Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>HideAway</p>
+	    		<p><strong>ACTORS:</strong>Josh,Jon</p>
+	    		<p>Drama occurs<br> in USA</p>
+	    		<p><strong>RELEASED:</strong> 2013</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Hideway','movie25.mp4','Josh,Jon')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Hideway')">remove</button>
+	    	</div>
+	    </div>
+		</div>
+	</div>
+
+	 <div class="col-md-3 col-sm-6 moviecard">
+	 	<div class="card card-body">
+		<video class="movie one"  width="250" controls preload="metadata" poster="abandons.jpg">
+			
+			<source  src="movie26.mp4" type="video/mp4">
+
+		</video><br>
+		<button class="btn btn-danger" data-bs-toggle="collapse" data-bs-target="#movie23Info">
+	    	info
+	    </button>
+
+	    <div class="collapse" id="movie23Info" >
+	    	<div class="card card-body">
+	    		<p><strong>MOVIE:</strong>Abandons</p>
+	    		<p><strong>ACTORS:</strong>,Jerico,Toure</p>
+	    		<p>Cow woman using<br> guns to hunt</p>
+	    		<p><strong>RELEASED:</strong> 2023</p>
+	    		<button class="btn btn-success" onclick="saveMovie('Abandons','movie26.mp4','Jerico,Toure')">save</button>
+	    		<button class="btn btn-success" onclick="remove('Abandons')">remove</button>
+	    	</div>
+	    </div>
+	</div>
+	  </div>
+	</section>
+	</div>
+	
+	
+	
+<section class="info">
+	<h3>WHAT TO KNOW:</h3><br>
+
+  <p>This page was created by one of the bests in the world:<br>
+		<ul>
+			<li>Thuto Ramabele</li>
+			<li>Sanelesewe Majoro</li>
+			<li>Mokatso Makhetha</li>
+			<li>Khothatso Masithela</li>
+			
+		
+	    </ul>
+	   <p> That is the reason we have a logo of (TSM).</p>
+  </p>
+</section>
+
+ <section id="mp">
+ 	<h5 class="mppp">CONTACT HERE!!</h5><br><br>
+ 	<nav class="mpp">
+ 		<a href="mailto:ramabelethuto60@gmail.com">ramabelethuto60@gmail.com</a>
+ 		<a class="btn btn-success" href="#yoh">Go up</a>
+ 	</nav>
+ 	<p><strong>Numbers:</strong> 56000000</p>
+
+ </section>
+<script>
+	function filtering(category){
+		let group =document.querySelectorAll(".movie");
+
+		for(let a=0; a<group.length; a++){
+			if(category=="all" ||  group[a].classList.contains(category)){
+				group[a].style.display="block";
+			}
+			else if(group[a].classList.contains(category)){
+				group[a].style.display="block";
+			}
+			
+			else{
+				group[a].style.display="none";
+			}
+		}
+	}
+
+
+	function saveMovie(name, video,actors){
+  let saved = JSON.parse(localStorage.getItem("savedMovies") || "[]");
+  if(!saved.find(m => m.name === name)){
+    saved.push({name: name, video: video, actors: actors});
+    localStorage.setItem("savedMovies", JSON.stringify(saved));
+  }
+  show();
+}
+
+function remove(name){
+  let saved = JSON.parse(localStorage.getItem("savedMovies") || "[]");
+  saved = saved.filter(m => m.name !== name); 
+  localStorage.setItem("savedMovies", JSON.stringify(saved));
+  show();
+}
+
+function show(){
+  let saved = JSON.parse(localStorage.getItem("savedMovies") || "[]");
+  let div = document.getElementById("savedList");
+  
+  if(saved.length==0){
+    div.innerHTML="No movies saved yet";
+  }else{
+    let html="";
+    for(let i=0; i<saved.length; i++){
+      html+= `
+        <div class="card" style="width:250px; display:inline-block; margin:10px;">
+          <video width="250" controls><source src="${saved[i].video}" type="video/mp4"></video>
+          <p><strong>${saved[i].name}</strong><br>Actors: ${saved[i].actors}</p>
+          <button class="btn btn-danger btn-sm" onclick="remove('${saved[i].name}')">Remove</button>
+        </div>`;
+    }
+    div.innerHTML=html;
+  }
+}
+show();
+
+function searchMovies(){
+	let input=document.getElementById("searchtab").value.toLowerCase();
+	let cards=document.getElementsByClassName('moviecard');
+
+	for(let i=0; i<cards.length; i++){
+		let movieText=cards[i].innerText.toLowerCase();
+
+		if(movieText.includes(input)){
+			cards[i].style.display="block";
+		}
+		else{
+			cards[i].style.display="none";
+		}
+	}
+}
+		
+
+
+	
+</script>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</div>
+</body>
+</html>
